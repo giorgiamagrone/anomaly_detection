@@ -1,0 +1,5 @@
+anomaly_env/
+bottle/
+can/
+__pycache__/
+.DS_Store
